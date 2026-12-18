@@ -543,7 +543,20 @@ footer { padding: var(--s-4) 0; background: var(--forest-darkest); border-top: 1
   color: #fff; background: var(--grad-forest); border-left: 5px solid var(--brand); border-radius: var(--radius);
   box-shadow: 0 14px 32px -14px rgba(11, 59, 36, .45);
 }
-.pubs .pubs-conf-name { flex: 1 1 22rem; margin: 0; font-size: 1.15rem; color: #fff; }
+.pubs-conf-main {
+  display: flex; align-items: center; gap: var(--s-2); flex: 1 1 24rem; min-width: 0;
+}
+.pubs-conf-logos {
+  display: flex; align-items: center; gap: .5rem; flex: none;
+}
+.conf-logo {
+  width: 54px; height: 54px; padding: 5px; object-fit: contain;
+  background: #FFFFFF; border: 1px solid rgba(255, 255, 255, .28); border-radius: 12px;
+  box-shadow: 0 6px 14px -6px rgba(0, 0, 0, .35);
+  transition: transform var(--t-fast) var(--ease);
+}
+.conf-logo:hover { transform: scale(1.06); }
+.pubs .pubs-conf-name { margin: 0; font-size: 1.15rem; color: #fff; }
 .pubs-conf-facts { display: flex; flex-direction: column; gap: .15rem; font-size: var(--fs-sm); color: rgba(255,255,255,.9); }
 .pubs-conf-facts li:first-child { font-weight: 700; color: #86EFAC; }
 
@@ -603,6 +616,9 @@ footer { padding: var(--s-4) 0; background: var(--forest-darkest); border-top: 1
   .timeline-card { padding: var(--s-2) var(--s-3); }
   .timeline-card::before { left: calc(-1.5rem - 1px); }
   .timeline::before { left: 5px; }
+  .pubs-conf { padding: var(--s-2) var(--s-3); }
+  .pubs-conf-main { flex-direction: column; align-items: flex-start; gap: .75rem; }
+  .conf-logo { width: 46px; height: 46px; padding: 4px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
