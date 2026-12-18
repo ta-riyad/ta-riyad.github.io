@@ -12,25 +12,25 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Md Tahrim Kobir Riyad — Portfolio</title>
+  <title>Md Tahrim Kobir Riyad — Plant Stress Biology &amp; Genomics</title>
   <meta name="description" content="Portfolio of Md Tahrim Kobir Riyad, B.Sc. Agriculture (Hons) student and Research Assistant at Sylhet Agricultural University, working on plant stress physiology, molecular biology and computational genomics.">
   <meta name="author" content="Md Tahrim Kobir Riyad">
-  <meta name="theme-color" content="#1B4769">
+  <meta name="theme-color" content="#0B4F4A">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Md Tahrim Kobir Riyad — Plant Stress Biology &amp; Computational Genomics">
-  <meta property="og:description" content="Research portfolio: plant stress physiology, molecular biology and bioinformatics. Sylhet Agricultural University, Bangladesh.">
+  <meta property="og:description" content="Research portfolio: plant stress physiology, molecular biology and bioinformatics. Seeking funded M.Sc. research opportunities in Europe, the US, and Australia.">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="sau.png" type="image/png">
 
-  <!-- Fonts (unchanged: Playfair Display + Inter) -->
+  <!-- Fonts: Playfair Display + Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..800;1,400..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500..800;1,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
 
-  <!-- Icon sprite (one stroke style used everywhere) -->
+  <!-- Icon sprite -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
       <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></symbol>
@@ -40,6 +40,9 @@
       <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
       <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
       <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20.5h16"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
       <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
       <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
       <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
@@ -48,11 +51,10 @@
 
   <a class="skip" href="#main">Skip to content</a>
 
-  <!-- NAVIGATION (link order matches the page order below) -->
+  <!-- NAVIGATION -->
   <header class="navbar">
     <div class="nav-container">
       <a href="#top" class="nav-brand">Tahrim K. Riyad</a>
-      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
       <nav aria-label="Primary">
         <ul class="nav-links" id="navLinks">
           <li><a href="#top">Home</a></li>
@@ -66,6 +68,13 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <div class="nav-controls">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Switch theme">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+      </div>
     </div>
   </header>
 
@@ -73,6 +82,7 @@
 
   <!-- 1. HERO -->
   <section id="hero" class="hero">
+    <div class="hero-ambient" aria-hidden="true"></div>
     <div class="container hero-inner">
       <figure class="hero-image">
         <div class="tilt">
@@ -81,35 +91,40 @@
         </div>
       </figure>
       <div class="hero-text">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Seeking Funded M.Sc. Positions · Europe, US &amp; Australia
+        </div>
         <p class="hero-affil">Sylhet Agricultural University, Bangladesh</p>
         <h1>Md Tahrim Kobir Riyad</h1>
         <p class="subtitle">B.Sc. Agriculture (Hons) Student &amp; Research Assistant</p>
-        <p class="bio">Interdisciplinary plant science researcher integrating experimental physiology and computational genomics to understand plant resilience to abiotic stress. Currently a Research Assistant at Sylhet Agricultural University, working in functional genomics, enzymatic kinetics, and structural bioinformatic modeling.</p>
-        <p class="direction">Seeking postgraduate research training in plant stress biology, functional genomics, and climate-resilient crop improvement.</p>
+        <p class="bio">Interdisciplinary plant science researcher integrating experimental stress physiology and computational genomics to uncover plant resilience mechanisms. Currently a Research Assistant at Sylhet Agricultural University, specializing in functional genomics, antioxidant enzymatic kinetics, and structural bioinformatic modeling.</p>
+        <p class="direction">Targeting funded postgraduate research in plant stress biology, functional genomics, and climate-resilient crop improvement.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="Curriculum_vitae.pdf" download="Md_Tahrim_Kobir_Riyad_CV.pdf"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-download"/></svg>Download CV</a>
-          <a class="btn btn-ghost" href="#conferences">Explore My Research</a>
-          <a class="view-link" href="#contact">Contact Me</a>
+          <a class="btn btn-ghost" href="#conferences">Explore Research</a>
+          <button type="button" class="btn btn-subtle" data-copy="tahrim.ag@student.sau.ac.bd">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-copy"/></svg>Copy Email
+          </button>
         </div>
       </div>
     </div>
     <div class="container">
       <dl class="stats-row">
-        <div class="stat"><dt class="stat-label">Research assistantships</dt><dd class="stat-num" data-count="2">2</dd></div>
-        <div class="stat"><dt class="stat-label">Conference presentation</dt><dd class="stat-num" data-count="1">1</dd></div>
-        <div class="stat"><dt class="stat-label">Course Certificates</dt><dd class="stat-num" data-count="13">13</dd></div>
-        <div class="stat"><dt class="stat-label">Society Memberships</dt><dd class="stat-num" data-count="2">2</dd></div>
+        <div class="stat"><dt class="stat-label">Active Lab Assistantships</dt><dd class="stat-num" data-count="2">2</dd></div>
+        <div class="stat"><dt class="stat-label">Conference Abstracts</dt><dd class="stat-num" data-count="5">5</dd></div>
+        <div class="stat"><dt class="stat-label">Verified Certificates</dt><dd class="stat-num" data-count="15">15</dd></div>
+        <div class="stat"><dt class="stat-label">International Societies</dt><dd class="stat-num" data-count="2">2</dd></div>
       </dl>
     </div>
   </section>
-
 
   <!-- 2. EXPERIENCE & EDUCATION -->
   <section id="experience" class="section section-alt">
     <div class="container">
       <div class="section-header" data-reveal>
         <h2 data-split>Experience &amp; Education</h2>
-        <p class="section-subtext">Most recent first. All three positions are ongoing.</p>
+        <p class="section-subtext">Hands-on wet-lab physiology and dry-lab genomics training alongside undergraduate studies.</p>
       </div>
 
       <ol class="timeline">
@@ -122,7 +137,7 @@
             </div>
             <span class="date-badge">May 2026 – Present</span>
           </div>
-          <p class="timeline-desc">Conducting gene family analysis and functional annotation using NCBI, TAIR, Phytozome, and AlphaFold.</p>
+          <p class="timeline-desc">Conducting genome-wide gene family analysis, phylogenetic reconstruction, and functional/structural annotation using NCBI, TAIR, Phytozome, and AlphaFold.</p>
           <dl class="meta">
             <div><dt>Tools</dt><dd>NCBI, TAIR, Phytozome, AlphaFold</dd></div>
             <div><dt>Status</dt><dd>Ongoing</dd></div>
@@ -147,7 +162,7 @@
             </div>
             <span class="date-badge">Feb 2025 – Present</span>
           </div>
-          <p class="timeline-desc">Running molecular and biochemical techniques, instrument operation, and stress physiology experiments.</p>
+          <p class="timeline-desc">Executing molecular and biochemical assays, UV–Vis spectrophotometry, instrument operation, and controlled abiotic stress physiology experiments.</p>
           <dl class="meta">
             <div><dt>Status</dt><dd>Ongoing</dd></div>
           </dl>
@@ -174,7 +189,7 @@
           <dl class="meta">
             <div><dt>Status</dt><dd>Ongoing</dd></div>
           </dl>
-          <p class="edu-label">Coursework</p>
+          <p class="edu-label">Core Coursework</p>
           <div class="tags">
             <span class="tag">Plant Physiology</span>
             <span class="tag">Crop Science</span>
@@ -208,52 +223,51 @@
     </div>
   </section>
 
-
   <!-- 3. RESEARCH INTERESTS -->
   <section id="research" class="section">
     <div class="container">
       <div class="section-header" data-reveal>
-        <h2 data-split>Research interests</h2>
-        <p class="section-subtext">Exploring plant resilience through integrated experimental and computational approaches.</p>
+        <h2 data-split>Research Interests</h2>
+        <p class="section-subtext">Bridging experimental plant physiology with computational genomics to build climate-resilient crops.</p>
       </div>
       <div class="cards-grid">
-        <article class="card" data-reveal>
+        <article class="card feature-card" data-reveal>
           <span class="card-icon"><svg class="icon"><use href="#i-leaf"/></svg></span>
           <h3>Plant Stress Physiology</h3>
-          <p>Designing and conducting seed germination and abiotic stress resilience experiments.</p>
+          <p>Designing and conducting seed germination, drought, and salinity stress resilience trials with multivariate physiological phenotyping.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card feature-card" data-reveal>
           <span class="card-icon"><svg class="icon"><use href="#i-dna"/></svg></span>
           <h3>Molecular Biology</h3>
-          <p>DNA extraction and biochemical assays for antioxidant enzymes and stress markers.</p>
+          <p>DNA extraction and quantitative biochemical assays for antioxidant enzymes, reactive oxygen species, and stress biomarkers.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card feature-card" data-reveal>
           <span class="card-icon"><svg class="icon"><use href="#i-code"/></svg></span>
           <h3>Bioinformatics &amp; Genomics</h3>
-          <p>Genome-wide identification, gene expression profiling, and structural predictions.</p>
+          <p>Genome-wide gene family identification, transcriptomic expression profiling, and 3D protein structure predictions via AlphaFold.</p>
         </article>
       </div>
     </div>
   </section>
 
-
-<!-- 4. PUBLICATIONS -->
+  <!-- 4. PUBLICATIONS -->
   <section id="conferences" class="section section-alt pubs">
     <div class="container">
       <div class="section-header" data-reveal>
-        <h2 data-split>Publications</h2>
-        <p class="section-subtext">Research contributions in plant genomics, gene expression, and abiotic stress physiology, presented as accepted conference abstracts.</p>
+        <h2 data-split>Publications &amp; Conferences</h2>
+        <p class="section-subtext">Peer-reviewed conference abstracts in plant genomics, gene expression, and abiotic stress physiology.</p>
       </div>
 
-      <dl class="pubs-summary" data-reveal style="grid-template-columns:repeat(2,1fr)">
-        <div><dt>Posters presented</dt><dd>5</dd></div>
-        <div><dt>As presenting author</dt><dd>1</dd></div>
+      <dl class="pubs-summary" data-reveal>
+        <div><dt>Accepted Abstracts</dt><dd>5</dd></div>
+        <div><dt>Presenting Author</dt><dd>1</dd></div>
+        <div><dt>International Venues</dt><dd>2</dd></div>
       </dl>
 
       <!-- CONFERENCE SEGMENT 1: SABC 2027 -->
       <div class="pubs-group">
         <div class="pubs-group-head" data-reveal>
-          <h3 class="pubs-group-title">Accepted conference abstracts · 2027</h3>
+          <h3 class="pubs-group-title">Accepted Conference Abstracts · 2027</h3>
         </div>
 
         <div class="pubs-conf" data-reveal>
@@ -265,7 +279,6 @@
         </div>
 
         <div class="poster-grid">
-
           <article class="poster" id="poster-5" data-reveal style="--i:0">
             <div class="poster-top">
               <span class="poster-ref" aria-label="Poster 5">P5</span>
@@ -278,14 +291,13 @@
               <span class="poster-presenter">Presenter: Md Arifur Rahman</span>
             </div>
           </article>
-
         </div>
       </div>
 
       <!-- CONFERENCE SEGMENT 2: BSPST 2026 -->
       <div class="pubs-group">
         <div class="pubs-group-head" data-reveal>
-          <h3 class="pubs-group-title">Accepted conference abstracts · 2026</h3>
+          <h3 class="pubs-group-title">Accepted Conference Abstracts · 2026</h3>
         </div>
 
         <div class="pubs-conf" data-reveal>
@@ -297,11 +309,10 @@
         </div>
 
         <div class="poster-grid">
-
           <article class="poster is-presenting" id="poster-1" data-reveal style="--i:0">
             <div class="poster-top">
               <span class="poster-ref" aria-label="Poster 1">P1</span>
-              <span class="poster-role">Presenting author</span>
+              <span class="poster-role">Presenting Author</span>
             </div>
             <h4 class="poster-title">Genome-Wide Identification and Characterization of the FAR1 Gene Family in <i>Arabidopsis thaliana</i> with Their Developmental, Hormonal, and Stress-Responsive Expression</h4>
             <p class="pub-authors">Tasfiah Jahan, <strong class="me">Md Tahrim Kobir Riyad</strong>, KM Ahbab Zaman Aqib, Md Arifur Rahman, Md Mahdi Hasan Munna, and Md Jahid Hasan Jone</p>
@@ -348,23 +359,20 @@
               <span class="poster-presenter">Presenter: Md Mahdi Hasan Munna</span>
             </div>
           </article>
-
         </div>
       </div>
     </div>
   </section>
-
 
   <!-- 5. METHODS & TOOLS -->
   <section id="skills" class="section">
     <div class="container">
       <div class="section-header" data-reveal>
         <h2 data-split>Research Methods &amp; Tools</h2>
+        <p class="section-subtext">Technical stack spanning wet-lab assays, genomic pipelines, and statistical computing.</p>
       </div>
 
       <div class="skills-grid">
-
-        <!-- Laboratory & Plant Physiology -->
         <article class="card skill-group" data-reveal>
           <h3>Laboratory &amp; Plant Physiology</h3>
           <div class="tags">
@@ -377,7 +385,6 @@
           </div>
         </article>
 
-        <!-- Genomics & Bioinformatics -->
         <article class="card skill-group" data-reveal>
           <h3>Genomics &amp; Bioinformatics</h3>
           <div class="tags">
@@ -390,7 +397,6 @@
           </div>
         </article>
 
-        <!-- Software & Databases -->
         <article class="card skill-group" data-reveal>
           <h3>Software &amp; Databases</h3>
           <div class="tags">
@@ -407,25 +413,22 @@
           </div>
         </article>
 
-        <!-- Molecular Biology -->
         <article class="card skill-group" data-reveal>
           <h3>Molecular Biology</h3>
           <div class="tags">
             <span class="tag">DNA Extraction</span>
           </div>
         </article>
-
       </div>
     </div>
   </section>
-
 
   <!-- 6. FIELD & LABORATORY (GALLERY) -->
   <section id="gallery" class="section section-alt">
     <div class="container">
       <div class="section-header" data-reveal>
-        <h2 data-split>Field &amp; laboratory work</h2>
-        <p class="section-subtext">Select any photograph to view it larger.</p>
+        <h2 data-split>Field &amp; Laboratory Work</h2>
+        <p class="section-subtext">Select any photograph to inspect full-resolution details.</p>
       </div>
       <div class="gallery-grid">
         <figure class="gallery-item" data-reveal>
@@ -456,16 +459,15 @@
     </div>
   </section>
 
-
   <!-- 7. AFFILIATIONS & LEADERSHIP -->
   <section id="affiliations" class="section">
     <div class="container">
       <div class="section-header" data-reveal>
         <h2 data-split>Affiliations &amp; Leadership</h2>
-        <p class="section-subtext">Professional memberships and voluntary service.</p>
+        <p class="section-subtext">International scientific societies and community service.</p>
       </div>
 
-      <h3 class="group-title" data-reveal>Professional memberships</h3>
+      <h3 class="group-title" data-reveal>Professional Memberships</h3>
       <div class="cards-grid">
         <article class="card affil-card" data-reveal>
           <div class="affil-header">
@@ -488,14 +490,14 @@
         </article>
       </div>
 
-      <h3 class="group-title" id="leadership" data-reveal>Voluntary experience</h3>
+      <h3 class="group-title" id="leadership" data-reveal>Voluntary Experience</h3>
       <div class="cards-grid">
         <article class="card affil-card" data-reveal>
           <div class="affil-header">
             <img src="ioy.png" alt="International Organization of Youth logo" class="logo logo-wide" width="112" height="56" loading="lazy">
             <div><h4>International Organization of Youth (IOY)</h4><span class="status-tag">Ambassador · Bangladesh</span></div>
           </div>
-          <p class="affil-desc">Ambassador for Bangladesh with the International Organization of Youth</p>
+          <p class="affil-desc">Ambassador for Bangladesh with the International Organization of Youth.</p>
         </article>
         <article class="card affil-card" data-reveal>
           <div class="affil-header">
@@ -515,19 +517,24 @@
     </div>
   </section>
 
-
   <!-- 8. CERTIFICATIONS -->
   <section id="certifications" class="section section-alt">
     <div class="container">
       <div class="section-header" data-reveal>
-        <h2 data-split>Certifications</h2>
-        <p class="section-subtext">Completed online and short courses. Each entry opens the issuer's verification page.</p>
+        <h2 data-split>Verified Certifications</h2>
+        <p class="section-subtext">Specialized training from leading universities across Europe, North America, and Australia. Click any entry to verify.</p>
+      </div>
+
+      <div class="cert-filters" role="tablist" aria-label="Filter certifications" data-reveal>
+        <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All (15)</button>
+        <button type="button" class="filter-btn" data-filter="plant" role="tab" aria-selected="false">Plant Science (7)</button>
+        <button type="button" class="filter-btn" data-filter="bio" role="tab" aria-selected="false">Bioinformatics (4)</button>
+        <button type="button" class="filter-btn" data-filter="data" role="tab" aria-selected="false">Data Science (4)</button>
       </div>
 
       <div class="cert-groups">
-
         <!-- 1. Plant Science & Agriculture -->
-        <div class="cert-group" data-reveal>
+        <div class="cert-group" data-cat="plant" data-reveal>
           <h3>Plant Science &amp; Agriculture</h3>
           <ul class="cert-list">
             <li><a href="https://coursera.org/verify/2HH0FH8TCZOW" target="_blank" rel="noopener noreferrer"><img src="western%20aus.png" alt="University of Western Australia" class="logo" width="48" height="48" loading="lazy"><span class="cert-text"><span class="cert-name">Agriculture, Economics and Nature</span><span class="cert-org">University of Western Australia</span></span><svg class="icon icon-sm ext"><use href="#i-ext"/></svg></a></li>
@@ -541,7 +548,7 @@
         </div>
 
         <!-- 2. Bioinformatics & Genomics -->
-        <div class="cert-group" data-reveal>
+        <div class="cert-group" data-cat="bio" data-reveal>
           <h3>Bioinformatics &amp; Genomics</h3>
           <ul class="cert-list">
             <li><a href="https://coursera.org/verify/specialization/HGBR5II0ZXTR" target="_blank" rel="noopener noreferrer"><img src="toronto.png" alt="University of Toronto" class="logo" width="48" height="48" loading="lazy"><span class="cert-text"><span class="cert-name">Plant Bioinformatics Methods Specialization</span><span class="cert-org">University of Toronto</span></span><svg class="icon icon-sm ext"><use href="#i-ext"/></svg></a></li>
@@ -552,7 +559,7 @@
         </div>
 
         <!-- 3. Data Science & Programming -->
-        <div class="cert-group" data-reveal>
+        <div class="cert-group" data-cat="data" data-reveal>
           <h3>Data Science &amp; Programming</h3>
           <ul class="cert-list">
             <li><a href="https://certificates.cs50.io/eab072f5-d643-4126-bee1-c4f595328223.pdf?size=letter" target="_blank" rel="noopener noreferrer"><img src="harvard.png" alt="Harvard University" class="logo" width="48" height="48" loading="lazy"><span class="cert-text"><span class="cert-name">CS50's Introduction to Programming with Python</span><span class="cert-org">Harvard University</span></span><svg class="icon icon-sm ext"><use href="#i-ext"/></svg></a></li>
@@ -561,18 +568,16 @@
             <li><a href="https://www.coursera.org/account/accomplishments/verify/15VKXLRCIYAI" target="_blank" rel="noopener noreferrer"><img src="IBM.png" alt="IBM" class="logo" width="48" height="48" loading="lazy"><span class="cert-text"><span class="cert-name">Python for Data Science, AI &amp; Development</span><span class="cert-org">IBM</span></span><svg class="icon icon-sm ext"><use href="#i-ext"/></svg></a></li>
           </ul>
         </div>
-
       </div>
     </div>
   </section>
-
 
   <!-- 9. CONTACT -->
   <section id="contact" class="section contact-section">
     <div class="container">
       <div class="section-header" data-reveal>
-        <h2 data-split>Contact &amp; Academic links</h2>
-        <p class="section-subtext">Open to research collaborations, academic discussions, and graduate opportunities.</p>
+        <h2 data-split>Contact &amp; Academic Links</h2>
+        <p class="section-subtext">Open to funded M.Sc. opportunities, research collaborations, and academic discussions across Europe, the US, and Australia.</p>
       </div>
       <ul class="contact-grid">
         <li data-reveal><a class="contact-row" href="mailto:tahrim.ag@student.sau.ac.bd">
@@ -607,6 +612,7 @@
   </footer>
 
   <a href="#top" class="back-to-top" aria-label="Back to top"><svg class="icon"><use href="#i-up"/></svg></a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <!-- Lightbox -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
